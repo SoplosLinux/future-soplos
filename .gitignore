@@ -1,0 +1,7 @@
+# Packaging script
+future-soplos-cursors.sh
+
+# Build output
+build/
+*.deb
+__pycache__/

@@ -1,0 +1,15 @@
+Package: future-soplos-cursors
+Version: 1.0.0
+Section: x11
+Priority: optional
+Architecture: all
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://github.com/SoplosLinux/future-soplos
+Description: Future cursor theme in the Soplos Linux colors
+ The Future cursors recolored with the Soplos palette, installed in
+ /usr/share/icons/Future-Soplos. The theme has a scalable SVG version, which
+ GNOME 51 needs, and the XCursor files for every other desktop.
+ .
+ Based on Future cursors by yeyushengfan258, which is based on Capitaine
+ cursors.
+ Build date: 2026-11-27
