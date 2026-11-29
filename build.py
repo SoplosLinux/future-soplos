@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Builds the Future Soplos cursor theme from src/ into the folder given
-(build/Future-Soplos by default).
+(build/Future-cursors by default). The folder
+keeps the name Future-cursors, which the settings of Soplos Linux use; the
+theme shows as Future Soplos.
 
 The theme carries the two formats:
   cursors_scalable/  SVG with a metadata.json per cursor, which GNOME Shell 51
@@ -88,7 +90,7 @@ def aliases(cursors):
 
 
 def main():
-    out = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "build", "Future-Soplos"))
+    out = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "build", "Future-cursors"))
     if os.path.exists(out):
         shutil.rmtree(out)
     xcursor = os.path.join(out, "cursors")

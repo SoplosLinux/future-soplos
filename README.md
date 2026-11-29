@@ -1,6 +1,6 @@
 # Future Soplos
 
-![Version](https://img.shields.io/badge/version-1.0.0-blue)
+![Version](https://img.shields.io/badge/version-1.0.0--1-blue)
 ![License](https://img.shields.io/badge/license-GPL--3.0-green)
 ![Platform](https://img.shields.io/badge/platform-Linux-lightgrey)
 ![Format](https://img.shields.io/badge/cursors-SVG%20%2B%20XCursor-orange)
@@ -36,16 +36,25 @@ White, black and grays are the same.
 ### Debian package
 
 ```bash
-sudo apt install ./future-soplos-cursors_1.0.0_all.deb
+sudo apt install ./future-soplos-cursors_1.0.0-1_all.deb
 ```
 
-It installs the theme in `/usr/share/icons/Future-Soplos/` and depends on no
+It installs the theme in `/usr/share/icons/Future-cursors/` and depends on no
 other package. Then choose **Future Soplos** in the cursor settings of the
 desktop. On GNOME, from a terminal:
 
 ```bash
-gsettings set org.gnome.desktop.interface cursor-theme 'Future-Soplos'
+gsettings set org.gnome.desktop.interface cursor-theme 'Future-cursors'
 ```
+
+## Replacing the Future cursors
+
+Soplos Linux came with the Future cursors in `/usr/share/icons/Future-cursors`,
+and its settings use that name. The package installs Future Soplos in that same
+folder, removing the old cursors, so every setting that asks for
+`Future-cursors` gets the new ones and the theme is listed only once, as
+**Future Soplos**. A copy in the folder of a user (`~/.local/share/icons` or
+`~/.icons`) is not touched and goes first.
 
 ## Building
 
@@ -53,7 +62,7 @@ The drawings are in `src/svg/`, and the sizes, hot spots and animation times in
 `src/config/`. `src/aliases.list` gives the other names of each cursor.
 
 ```bash
-./build.py                  # the theme, in build/Future-Soplos/
+./build.py                  # the theme, in build/Future-cursors/
 ./future-soplos-cursors.sh  # the Debian package
 ```
 

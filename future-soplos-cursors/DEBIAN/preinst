@@ -1,0 +1,20 @@
+#!/bin/bash
+set -e
+
+# The theme goes in the folder Future-cursors, the name the settings of Soplos
+# Linux use. What is there before unpacking has to go:
+#  - the link to Future-Soplos that version 1.0.0 made: unpacking over it would
+#    write inside the folder it points to;
+#  - on a first installation, the old Future cursors the Soplos systems came
+#    with, copied by hand and owned by no package.
+OLD="$DPKG_ROOT/usr/share/icons/Future-cursors"
+
+if [ "$1" = "install" ] || [ "$1" = "upgrade" ]; then
+    if [ -L "$OLD" ]; then
+        rm -f "$OLD"
+    elif [ "$1" = "install" ] && [ -d "$OLD" ]; then
+        rm -rf "$OLD"
+    fi
+fi
+
+exit 0
